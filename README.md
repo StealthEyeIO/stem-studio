@@ -31,8 +31,12 @@ Then open http://localhost:8000 in a browser. Open it over http or https rather 
 - `assets/soundtouch.js` — the SoundTouch tempo and pitch engine, loaded unmodified at runtime.
 - `assets/soundtouch-LICENSE.txt` — the SoundTouch licence.
 
+## Browser notes
+
+Video export uses MediaRecorder and works in Chrome and Edge. The exported video format depends on the browser: mp4 or webm.
+
 ## Licence
 
 Stem Studio's own code is MIT licensed. See `LICENSE`.
 
-SoundTouch is a separate component. It is licensed under LGPL-2.1 and is copyright Olli Parviainen. Its licence text is in `assets/soundtouch-LICENSE.txt`.
+SoundTouch is a separate component. It is licensed under LGPL-2.1-or-later and is copyright Olli Parviainen, Ryan Berdeen, Jakub Fiala, and Steve 'Cutter' Blades. Its licence text is in `assets/soundtouch-LICENSE.txt`. See `NOTICE`.

@@ -1,0 +1,17 @@
+NOTICE
+
+Third-party component: assets/soundtouch.js
+
+SoundTouch JS audio processing library, carried unmodified from upstream.
+
+Copyright (c) Olli Parviainen
+Copyright (c) Ryan Berdeen
+Copyright (c) Jakub Fiala
+Copyright (c) Steve 'Cutter' Blades
+
+Licensed under the GNU Lesser General Public License v2.1 or later
+(LGPL-2.1-or-later). Its full licence text is in assets/soundtouch-LICENSE.txt.
+
+Note: assets/soundtouch.js ends with a sourceMappingURL reference to a
+source map that is not shipped in this repository. The file is carried
+unmodified.
