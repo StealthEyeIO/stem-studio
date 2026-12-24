@@ -2,7 +2,7 @@
 
 A free stem mixer that runs entirely in the browser. Stems in, finished songs and videos out.
 
-Live version: https://stealtheye.io/studio
+Live version: https://stealtheye.io/studio?utm_source=github&utm_medium=oss&utm_campaign=stem-studio
 
 ## What it does
 
